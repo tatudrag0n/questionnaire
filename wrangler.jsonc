@@ -1,5 +1,7 @@
 {
   "name": "questionnaire",
+  "preview_urls": false,
+  "workers_dev": false,
   "main": "worker.js",
   "compatibility_date": "2026-11-12",
   "build": { "command": "node scripts/build.mjs" },
